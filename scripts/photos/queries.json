@@ -1,1 +1,14 @@
-{}
+{
+  "hero": ["incategory:\"Cable Street Mural\"", "Cable Street mural Shadwell", "matchgirls strike 1888 photograph"],
+  "docklands": ["Museum of London Docklands warehouse West India Quay", "No. 1 Warehouse West India Quay", "West India Quay warehouses"],
+  "gladstone": ["Gladstone Statue Bow Church", "Gladstone statue Bow Road red hands"],
+  "match-works": ["Bow Quarter Fairfield Road Bryant May", "Security Lodge Moreland Cottages Fairfield Road", "Bryant and May factory Bow"],
+  "match-works--mat-plaque": ["Match Girls Strike blue plaque Bow"],
+  "lunch": ["Whitechapel Market Whitechapel Road", "Whitechapel Road market stalls"],
+  "cable-street": ["incategory:\"Cable Street Mural\"", "Cable Street mural"],
+  "freedom": ["Freedom Press Angel Alley", "Freedom Bookshop Whitechapel", "Anarchists in Angel Alley"],
+  "freedom--fre-faces": ["Angel Alley anarchist portraits mural Whitechapel"],
+  "clerkenwell-green": ["Clerkenwell Green", "Old Sessions House Clerkenwell Green"],
+  "marx-library": ["incategory:\"Marx Memorial Library\"", "Marx Memorial Library 37a Clerkenwell Green"],
+  "marx-library--lib-fresco": ["Marx Memorial Library fresco Hastings mural"]
+}

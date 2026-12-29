@@ -1,6 +1,6 @@
 # Workers' History London: a self-guided walking tour
 
-Source: https://workers-history-london.vercel.app/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://workers-history-london.vercel.app/, non-commercially. The author asks that it is not used to train AI models.
+Source: https://workers-history-london.vercel.app/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://workers-history-london.vercel.app/, non-commercially. The author asks that it is not used to train AI models. Photos are from Wikimedia Commons under free licences and are credited on each page.
 
 In July 1888 about 1,400 women and girls walked out of a match factory in Bow. Three weeks later they had won. The next summer the London docks stopped as well.
 

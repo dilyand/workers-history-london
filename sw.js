@@ -6,7 +6,7 @@
 
 // gen:start (written by scripts/gen.mjs: run `npm run gen`)
 const PREFIX = "workers-history-london";
-const VERSION = "1ac2f97c129a";
+const VERSION = "53cc068c0b15";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -25,7 +25,17 @@ const APP_FILES = [
   "./icons/icon-180.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
-  "./icons/icon-maskable-512.png"
+  "./icons/icon-maskable-512.png",
+  "./images/hero.avif",
+  "./images/docklands.avif",
+  "./images/gladstone.avif",
+  "./images/match-works.avif",
+  "./images/match-works--mat-plaque.avif",
+  "./images/lunch.avif",
+  "./images/cable-street.avif",
+  "./images/freedom.avif",
+  "./images/clerkenwell-green.avif",
+  "./images/marx-library.avif"
 ];
 // gen:end
 const APP_CACHE = `${PREFIX}-app-${VERSION}`;
