@@ -32,6 +32,12 @@ test("closed by weekday, season or closure; past closures disappear", () => {
   assert.match(alertsFor(works, date(2027, 5, 1))[0].text, /from 1 June 2027/);
 });
 
+test("a one-day closure is not described as a range", () => {
+  const day = { closures: [{ from: "2027-06-05", to: "2027-06-05" }] };
+  assert.equal(closedOn(day, date(2027, 6, 5)), "Closed today.");
+  assert.equal(alertsFor(day, date(2027, 6, 1))[0].text, "Closed on 5 June 2027.");
+});
+
 test("arrival early, in a lunch gap, late and in time", () => {
   const text = (h, m) => alertsFor(house, SAT, date(2027, 6, 5, h, m))[0]?.text;
   assert.match(text(10, 0), /Opens at 11:00/);
