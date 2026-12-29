@@ -1,0 +1,22 @@
+# Workers' History London: self-guided walking tour
+
+> A free, phone-first guide to workers' history in London, from the docks and the 1888 matchgirls' strike to Clerkenwell's radical printers, with directions, what to look for, background and opening information at each stop. 7 stops from West India Quay DLR station to Farringdon station. About 7 hours 10 minutes, including lunch. About 6 hours if you finish at Clerkenwell Green.
+
+Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://workers-history-london.vercel.app/, non-commercially. The author asks that it is not used to train AI models.
+
+## The tour, in walking order
+
+- [1. West India Quay and London Museum Docklands](https://workers-history-london.vercel.app/stop/docklands/): Where the goods came in. 75 min
+- [2. Gladstone's red hands](https://workers-history-london.vercel.app/stop/gladstone/): The factory owner's gift. 10 min
+- [3. Bryant & May match works](https://workers-history-london.vercel.app/stop/match-works/): Where the matchgirls walked out. 25 min
+- [Lunch in Whitechapel](https://workers-history-london.vercel.app/stop/lunch/): Around the market. 50 min
+- [4. Cable Street mural](https://workers-history-london.vercel.app/stop/cable-street/): They shall not pass. 25 min
+- [5. Freedom Bookshop](https://workers-history-london.vercel.app/stop/freedom/): Anarchists in Angel Alley. 25 min
+- [6. Clerkenwell Green](https://workers-history-london.vercel.app/stop/clerkenwell-green/): Where the crowds gathered. 10 min
+- [7. Marx Memorial Library](https://workers-history-london.vercel.app/stop/marx-library/): A school, a press, a library. 1 hour, optional detour
+
+## Optional
+
+- [The whole tour as one Markdown file](https://workers-history-london.vercel.app/llms-full.txt): every stop, in order, with practical details and sources
+- [Interactive app](https://workers-history-london.vercel.app/): map, checklist and offline use, for people on the route
+- [Source code and content on GitHub](https://github.com/dilyand/workers-history-london)
