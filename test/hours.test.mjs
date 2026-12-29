@@ -40,6 +40,14 @@ test("arrival early, in a lunch gap, late and in time", () => {
   assert.equal(text(15, 0), undefined);
 });
 
+test("time spent outside first counts towards opening", () => {
+  const stop = { hours: { daily: "10:00-17:00" }, outside: 5 };
+  const at = (h, m) => alertsFor(stop, SAT, date(2027, 6, 5, h, m))[0]?.text;
+  assert.equal(at(9, 55), undefined);
+  assert.match(at(9, 54), /Opens at 10:00/);
+  assert.match(at(17, 0), /after closing time/);
+});
+
 test("one verdict for the whole tour", () => {
   const open = { id: "a" }, extra = { ...house, id: "x", optional: true };
   assert.equal(verdict([open, house], SAT).level, "ok");

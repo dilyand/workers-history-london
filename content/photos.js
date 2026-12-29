@@ -4,7 +4,7 @@
 
 export const photos = {
   "hero": {
-    src: "images/hero.avif", w: 1108, h: 744,
+    src: "images/hero.avif", w: 1108, h: 744, focus: "50% 15%",
     alt: "Black and white photograph from 1888: the matchgirls' strike committee with Annie Besant and Herbert Burrows, some women standing behind a rail and others seated in front",
     author: "Unknown", license: "Public domain",
     licenseUrl: "",

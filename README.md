@@ -47,6 +47,7 @@ Exports: `meta`, `beforeYouGo`, `parts`, `stops`, `finish`, and optionally `them
 | `season` | `{ from: "03-01", to: "11-30" }` |
 | `closures` | `[{ from: "2026-12-01", to: "2027-03-04", reason }]`, or `message` in place of the whole "Closed until …" line. Gone once past; a coming one shows 60 days ahead |
 | `hoursNote` | Always shown |
+| `outside` | Minutes spent outside before going in, so arriving that much before opening isn't flagged |
 | `walkLink: false` | Hides the Google walking directions where they'd mislead |
 | `getThere`, `onArrival`, `context`, `practical` | Paragraphs |
 | `lookFor` | `{ label, items: [{ id, text, themes }] }` |

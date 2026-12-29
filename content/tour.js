@@ -58,7 +58,7 @@ export const parts = [
 export const stops = [
   {
     id: "docklands", part: 1, title: "West India Quay and London Museum Docklands", tagline: "Where the goods came in",
-    duration: "75 min", stay: 75, coords: [51.50745, -0.02386], access: "free",
+    duration: "75 min", stay: 75, outside: 5, coords: [51.50745, -0.02386], access: "free",
     getThere: [
       "From West India Quay station, walk west along the quay with the water on your left. The museum entrance is in the long brick warehouse on your right, about three minutes away.",
       "From Canary Wharf station, allow about seven minutes. The museum's page lists the best exit for each line.",
