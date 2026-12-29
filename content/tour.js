@@ -79,6 +79,7 @@ export const stops = [
       "In August 1889 they stopped work. Up to 75,000 men came out, and the port froze. They marched through the City with bands and banners, and £30,000 arrived from supporters in Australia. After about five weeks they had their sixpence.",
     ],
     hours: { daily: "10:00-17:00" },
+    closures: [{ from: "2027-12-24", to: "2027-12-26" }],
     hoursNote: "Usually open every day except 24–26 December. The galleries start to clear about 20 minutes before closing.",
     practical: [
       "Free, with no booking. There are lifts, toilets, lockers and a café.",
