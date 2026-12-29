@@ -270,7 +270,7 @@ export const finish = {
     title: "Another day: Marx's grave",
     intro: "Karl Marx is buried across town, in Highgate Cemetery. It's a trip of its own rather than an extra hour today.",
     items: [
-      { name: "Highgate Cemetery", distance: "About 45 minutes away by Tube and bus", coords: [51.5669, -0.1471], text: "Entry is paid, and the cemetery usually opens every day except Christmas Day and Boxing Day. It shuts earlier for part of the year. <a href=\"https://highgatecemetery.org/visit\" target=\"_blank\" rel=\"noopener\">Hours and tickets</a>." },
+      { name: "Highgate Cemetery", distance: "About 45 minutes away by Tube and bus", coords: [51.5669, -0.1471], mode: "transit", text: "Entry is paid, and the cemetery usually opens every day except Christmas Day and Boxing Day. It shuts earlier for part of the year. <a href=\"https://highgatecemetery.org/visit\" target=\"_blank\" rel=\"noopener\">Hours and tickets</a>." },
     ],
     outro: "",
   },

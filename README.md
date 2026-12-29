@@ -27,7 +27,7 @@ An independent guide, not affiliated with the places it mentions.
 Exports: `meta`, `beforeYouGo`, `parts`, `stops`, `finish`, and optionally `themes`, `themesOutro` and `shortOnTime`.
 
 - `meta`: `title`, `subtitle`, `intro` (paragraphs), `facts` (include a `Duration` such as "About 5 hours 25 minutes" or "5–6½ hours"), `plannedStart` (arrival at the first stop), `finishWalk`, `start` and `finish` (`name`, `short`, `coords`).
-- `finish`: `getThere`, `travel` (minutes of the final walk), `extensions` (`{ title, intro, items, outro }` or `null`).
+- `finish`: `getThere`, `travel` (minutes of the final walk), `extensions` (`{ title, intro, items, outro }` or `null`). Each item: `name`, `distance`, `coords`, `text`, and `mode: "transit"` if it is too far to walk.
 - `themes`: `{ id, name, short, text, icon }`. Icons are listed under "theme glyphs" in `app.js`, plus `texture`, `geometry`, `repetition`, `fortification`, `separation`, `landscape` and `scale`. Leave `themes` empty to hide the feature, and set `config.themes` when you use it.
 - `shortOnTime`: short paragraphs on what to skip. If the advice ends the tour early, **name the nearest station**: the finish page still describes the planned finish.
 

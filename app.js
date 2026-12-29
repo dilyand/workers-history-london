@@ -138,8 +138,8 @@ const alertList = (alerts) =>
   alerts.length
     ? `<ul class="alerts">${alerts.map((a) => `<li class="alert ${a.level}">${icon(a.level === "warn" ? "warn" : "info")}<span>${a.text}</span></li>`).join("")}</ul>`
     : "";
-const walkLink = (coords, label = "Walking directions") =>
-  `<a href="https://www.google.com/maps/dir/?api=1&destination=${coords[0]},${coords[1]}&travelmode=walking" target="_blank" rel="noopener">${icon("walk", 'width="18" height="18"')}${label} ↗</a>`;
+const walkLink = (coords, label = "Walking directions", mode = "walking") =>
+  `<a href="https://www.google.com/maps/dir/?api=1&destination=${coords[0]},${coords[1]}&travelmode=${mode}" target="_blank" rel="noopener">${icon(mode === "walking" ? "walk" : "pin", 'width="18" height="18"')}${label} ↗</a>`;
 const accessLabel = {
   outdoor: null,
   free: "Free interior",
@@ -627,7 +627,7 @@ function viewFinish() {
         ${finish.extensions.items.map((e) => `<li class="card">
           <h3>${e.name}<span>${e.distance}</span></h3>
           <p>${e.text}</p>
-          <div class="linkrow">${walkLink(e.coords, "Directions")}</div>
+          <div class="linkrow">${walkLink(e.coords, "Directions", e.mode)}</div>
         </li>`).join("")}
       </ul>
       ${finish.extensions.outro ? `<p style="margin-top:12px">${finish.extensions.outro}</p>` : ""}
