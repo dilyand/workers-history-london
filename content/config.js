@@ -3,7 +3,7 @@
 
 export const config = {
   slug: "workers-history-london",             // storage key and cache names come from this
-  site: "https://workers-history-london.vercel.app", // no trailing slash. Assumed: confirm after the Vercel import
+  site: "https://workers-history-london.vercel.app", // no trailing slash
   port: 4183,                         // one port per tour: saved progress and caches belong to the address
 
   shortName: "Workers' History",
