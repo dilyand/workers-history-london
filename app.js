@@ -244,7 +244,7 @@ function viewHome() {
     todayAlerts.push({ level: "warn", text: `<strong>${stop.title}</strong> (stop ${num[stop.id]}): ${why.replace(" — so closed today", "")}` });
   }
   for (const note of config.today?.notes ?? []) {
-    if (!note.day || note.day === day) todayAlerts.push({ level: "info", text: note.text });
+    if (note.day == null || note.day === day) todayAlerts.push({ level: "info", text: note.text });
   }
   for (const s of stops.filter((x) => x.booking?.required && !state.skipped[x.id])) {
     todayAlerts.push({ level: "info", text: `Book ahead: <a href="#/stop/${s.id}">${s.title}</a> at ${state.bookings[s.id] || s.booking.time}.` });
