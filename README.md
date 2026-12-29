@@ -2,6 +2,8 @@
 
 A free, phone-first, self-guided tour of workers' history in London, from a warehouse on the docks to the Marx Memorial Library. Plain HTML, CSS and JavaScript: no build step, no dependencies. Made from [tour-kit](https://github.com/dilyand/tour-kit)'s template.
 
+**Live: [workers-history-london.vercel.app](https://workers-history-london.vercel.app)**
+
 An independent guide, not affiliated with the places it mentions.
 
 ## Commands
