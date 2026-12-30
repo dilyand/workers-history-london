@@ -1,6 +1,6 @@
 # Workers' History London: a self-guided walking tour
 
-Source: https://workers-history-london.vercel.app/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://workers-history-london.vercel.app/, non-commercially. The author asks that it is not used to train AI models. Photos are from Wikimedia Commons under free licences and are credited on each page.
+Source: https://www.workershistorylondon.uk/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://www.workershistorylondon.uk/, non-commercially. The author asks that it is not used to train AI models. Photos are from Wikimedia Commons under free licences and are credited on each page.
 
 In July 1888 about 1,400 women and girls walked out of a match factory in Bow. Three weeks later they had won. The next summer the London docks stopped as well.
 
@@ -47,7 +47,7 @@ A sugar warehouse, an unloved statue and a factory gate.
 
 ### 1. West India Quay and London Museum Docklands: Where the goods came in
 
-URL: https://workers-history-london.vercel.app/stop/docklands/
+URL: https://www.workershistorylondon.uk/stop/docklands/
 Time: 75 min · Free interior
 Location: 51.50745, -0.02386
 
@@ -92,7 +92,7 @@ Sources: [London Museum Docklands: plan your visit](https://www.londonmuseum.org
 
 ### 2. Gladstone's red hands: The factory owner's gift
 
-URL: https://workers-history-london.vercel.app/stop/gladstone/
+URL: https://www.workershistorylondon.uk/stop/gladstone/
 Time: 10 min
 Location: 51.52843, -0.01789
 
@@ -125,7 +125,7 @@ Sources: [London Remembers: the Gladstone statue](https://www.londonremembers.co
 
 ### 3. Bryant & May match works: Where the matchgirls walked out
 
-URL: https://workers-history-london.vercel.app/stop/match-works/
+URL: https://www.workershistorylondon.uk/stop/match-works/
 Time: 25 min · Exterior only
 Location: 51.53115, -0.02222
 
@@ -159,7 +159,7 @@ Lunch, a giant mural and an anarchist bookshop.
 
 ### Lunch in Whitechapel: Around the market
 
-URL: https://workers-history-london.vercel.app/stop/lunch/
+URL: https://www.workershistorylondon.uk/stop/lunch/
 Time: 50 min
 Location: 51.51935, -0.06
 
@@ -181,7 +181,7 @@ Sources: [London Museum: the 1889 dockers' and tailors' strikes](https://www.lon
 
 ### 4. Cable Street mural: They shall not pass
 
-URL: https://workers-history-london.vercel.app/stop/cable-street/
+URL: https://www.workershistorylondon.uk/stop/cable-street/
 Time: 25 min
 Location: 51.51088, -0.05885
 
@@ -214,7 +214,7 @@ Sources: [National Archives: the Battle of Cable Street](https://www.nationalarc
 
 ### 5. Freedom Bookshop: Anarchists in Angel Alley
 
-URL: https://workers-history-london.vercel.app/stop/freedom/
+URL: https://www.workershistorylondon.uk/stop/freedom/
 Time: 25 min · Free interior
 Location: 51.51605, -0.07055
 
@@ -246,7 +246,7 @@ A meeting place for protest, and the library beside it.
 
 ### 6. Clerkenwell Green: Where the crowds gathered
 
-URL: https://workers-history-london.vercel.app/stop/clerkenwell-green/
+URL: https://www.workershistorylondon.uk/stop/clerkenwell-green/
 Time: 10 min
 Location: 51.52275, -0.10555
 
@@ -282,7 +282,7 @@ Sources: [Survey of London: Clerkenwell Green](https://www.british-history.ac.uk
 
 ### 7. Marx Memorial Library: A school, a press, a library
 
-URL: https://workers-history-london.vercel.app/stop/marx-library/
+URL: https://www.workershistorylondon.uk/stop/marx-library/
 Time: 1 hour · Ticketed · optional detour · booked for 16:00
 Location: 51.52293, -0.10572
 

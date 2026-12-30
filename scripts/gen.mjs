@@ -14,6 +14,7 @@ import { dirname, join } from "node:path";
 import * as tour from "../content/tour.js";
 import { photos } from "../content/photos.js";
 import { config } from "../content/config.js";
+import { reportUrl } from "../lib/report.js";
 
 const { meta, stops, parts, beforeYouGo, finish } = tour;
 const themes = tour.themes ?? [];
@@ -143,7 +144,8 @@ ${hasShare ? `  <meta property="og:image" content="${SHARE_IMAGE}">
 /* ───────────── stop pages ───────────── */
 
 const code = config.repo ? ` Code: <a href="${config.repo}" rel="noopener">AGPL-3.0, on GitHub</a>.` : "";
-const footer = `<footer class="credits"><p><b>Free to use, forever.</b> © ${config.year} ${config.author}. An independent guide, not affiliated with ${config.notAffiliated}. Tour text: <a href="${LICENCE_URL}" rel="license noopener">CC BY-NC-SA 4.0</a>.${code}</p></footer>`;
+const report = (s) => (config.reportEmail ? `<p>Something wrong or out of date? <a href="${esc(reportUrl({ email: config.reportEmail, tour: SITE_NAME, page: heading(s), url: stopUrl(s.id) }))}">Report a problem</a></p>` : "");
+const footer = (s) => `<footer class="credits">${report(s)}<p><b>Free to use, forever.</b> © ${config.year} ${config.author}. An independent guide, not affiliated with ${config.notAffiliated}. Tour text: <a href="${LICENCE_URL}" rel="license noopener">CC BY-NC-SA 4.0</a>.${code}</p></footer>`;
 
 const facts = (s) => [s.duration, ACCESS[s.access], s.optional && "optional detour", s.booking && `booked for ${s.booking.time}`, s.grid && `map ${s.grid}`].filter(Boolean);
 const legLines = (leg) => [...(leg.steps ?? []), ...(leg.ifDisrupted ?? []).map((t) => `If it's disrupted: ${t}`)];
@@ -200,7 +202,7 @@ ${s.sources ? `\n      <h2>Sources</h2>\n      <ul>${s.sources.map((x) => `<li><
       <p><a class="btn" href="/#/stop/${s.id}">Open this stop in the interactive tour</a></p>
     </article>
   </main>
-  ${footer}
+  ${footer(s)}
 </body>
 </html>
 `;
@@ -378,7 +380,7 @@ const packageJson = () => {
 
 function serviceWorker(files) {
   const appFiles = [
-    "index.html", "styles.css", "accent.css", "app.js", "lib/hours.js", "lib/schedule.js",
+    "index.html", "styles.css", "accent.css", "app.js", "lib/hours.js", "lib/schedule.js", "lib/report.js",
     "content/config.js", "content/tour.js", "content/photos.js",
     "vendor/leaflet.js", "vendor/leaflet.css", "manifest.webmanifest",
     "icons/icon.svg", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png",

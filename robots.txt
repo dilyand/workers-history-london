@@ -24,4 +24,4 @@ User-agent: Omgilibot
 User-agent: Timpibot
 Disallow: /
 
-Sitemap: https://workers-history-london.vercel.app/sitemap.xml
+Sitemap: https://www.workershistorylondon.uk/sitemap.xml

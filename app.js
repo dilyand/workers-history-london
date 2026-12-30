@@ -3,6 +3,7 @@ import { photos } from "./content/photos.js";
 import { config } from "./content/config.js";
 import { alertsFor as hoursAlerts, verdict, clock as fmt, DAYS } from "./lib/hours.js";
 import { schedule as buildSchedule } from "./lib/schedule.js";
+import { reportUrl } from "./lib/report.js";
 
 const { meta, stops, parts, beforeYouGo, finish } = tour;
 const themes = tour.themes ?? [];
@@ -152,6 +153,10 @@ const accessLabel = {
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const photoFor = (stopId, itemId) => photos[itemId ? `${stopId}--${itemId}` : stopId];
+
+const reportHref = (page, path = "") => esc(reportUrl({ email: config.reportEmail, tour: config.siteName ?? config.docTitle, page, url: `${config.site}/${path}` }));
+const reportLine = (page, path) => config.reportEmail ? `<p class="report">Something wrong or out of date? <a href="${reportHref(page, path)}">Report a problem</a></p>` : "";
+const reportFooter = () => config.reportEmail ? `<p>Found a mistake or a bug? Email <a href="${reportHref("Home")}">${config.reportEmail}</a>.</p>` : "";
 
 /** Short attribution line: author linked to the source page, licence linked to its deed. */
 function credit(p) {
@@ -314,6 +319,7 @@ function viewHome() {
 
     <footer class="credits">
       <p class="licence"><b>Free to use, forever.</b> © ${config.year} ${config.author}. An independent guide, not affiliated with ${config.notAffiliated}. Tour text: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener license">CC BY-NC-SA 4.0</a> (share it, but don't sell it).${config.repo ? ` Code: <a href="${config.repo}" target="_blank" rel="noopener">AGPL-3.0, on GitHub</a>.` : ""}</p>
+      ${reportFooter()}
       <p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. ${officialMap?.gridNote ? `Grid references refer to the <a href="${officialMap.url}" target="_blank" rel="noopener">${officialMap.gridNote}</a>${officialMap.gridOwner ? ` (${officialMap.gridOwner})` : ""}. ` : ""}Opening details change, so check venues' own pages before you go.</p>
       ${Object.keys(photos).length ? `<details class="photo-credits">
         <summary>Photo credits</summary>
@@ -459,6 +465,8 @@ function viewStop(id) {
       ${nextKept
         ? `<a class="next-card ${photos[nextKept.id] ? "has-img" : ""}" href="#/stop/${nextKept.id}">${photos[nextKept.id] ? `<img src="${photos[nextKept.id].src}" alt="" loading="lazy" decoding="async">` : ""}<span><small>Next · ${isBreak(nextKept) ? "Break" : `Stop ${num[nextKept.id]}`}</small><b>${nextKept.title}</b><span class="t">${nextKept.duration}${nextKept.optional ? " · optional" : ""}</span></span>${icon("next")}</a>`
         : `<a class="next-card" href="#/finish"><span><small>Last stop done</small><b>${config.finish.nextTitle}</b>${config.finish.nextText ? `<span class="t">${config.finish.nextText}</span>` : ""}</span>${icon("next")}</a>`}
+
+      ${reportLine(label(s), `stop/${s.id}/`)}
     </article>
   </main>
 
@@ -632,6 +640,8 @@ function viewFinish() {
       </ul>
       ${finish.extensions.outro ? `<p style="margin-top:12px">${finish.extensions.outro}</p>` : ""}
     </section>` : ""}
+
+    ${reportLine("Finish")}
 
     <div class="danger-zone">
       <button class="btn block quiet" type="button" data-act="reset">Start a new visit</button>

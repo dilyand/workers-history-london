@@ -32,6 +32,9 @@ const coords = (where, c) => inBounds(c) || fail(where, `coords ${JSON.stringify
 if (!/^https:\/\/[^/]+$/.test(config.site) || /change-me/i.test(config.site) || (!config.sample && /\.example$|example\.com/.test(config.site))) {
   fail("config.site", `"${config.site}" is not a real address (https://…, no trailing slash)`);
 }
+if (!/^[^@\s]+@[^@\s]+\.[a-z]+$/.test(config.reportEmail ?? "") || (!config.sample && /@example\./.test(config.reportEmail))) {
+  fail("config.reportEmail", `"${config.reportEmail}" is not a real address (problem reports go there)`);
+}
 if (!/^[a-z0-9-]+$/.test(config.slug)) fail("config.slug", "must be lowercase-kebab");
 if (config.port === 4173) fail("config.port", "4173 belongs to the first tour");
 

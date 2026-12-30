@@ -3,7 +3,7 @@
 
 export const config = {
   slug: "workers-history-london",             // storage key and cache names come from this
-  site: "https://workers-history-london.vercel.app", // no trailing slash
+  site: "https://www.workershistorylondon.uk", // no trailing slash
   port: 4183,                         // one port per tour: saved progress and caches belong to the address
 
   shortName: "Workers' History",
@@ -21,6 +21,7 @@ export const config = {
   year: 2026,
   author: "Dilyan Damyanov",
   repo: "https://github.com/dilyand/workers-history-london",
+  reportEmail: "reports@workershistorylondon.uk", // public: where "Report a problem" sends to
   notAffiliated: "London Museum, Freedom Press, the Marx Memorial Library or any of the places it mentions",
   analytics: true,
   allowWords: ["farringdon", "estate"], // words the leftover check would otherwise reject

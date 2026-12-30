@@ -2,7 +2,7 @@
 
 A free, phone-first, self-guided tour of workers' history in London, from a warehouse on the docks to the Marx Memorial Library. Plain HTML, CSS and JavaScript: no build step, no dependencies. Made from [tour-kit](https://github.com/dilyand/tour-kit)'s template.
 
-**Live: [workers-history-london.vercel.app](https://workers-history-london.vercel.app)**
+**Live: [www.workershistorylondon.uk](https://www.workershistorylondon.uk)**
 
 An independent guide, not affiliated with the places it mentions.
 
@@ -16,10 +16,10 @@ An independent guide, not affiliated with the places it mentions.
 
 ## Where things are
 
-- `content/config.js`: name, address, port, colours, wording, map settings. Each field is commented.
+- `content/config.js`: name, address, port, the public email for problem reports (`reportEmail`), colours, wording, map settings. Each field is commented.
 - `content/tour.js`: the route and its writing.
 - `content/photos.js`: photos and their credits.
-- `lib/`: the forecast and opening-hours logic, tested in `test/`.
+- `lib/`: the forecast, opening-hours and problem-report logic, tested in `test/`.
 - `app.js`, `styles.css`: the app. Tours shouldn't need to change them.
 
 `npm run gen` writes `stop/`, `sitemap.xml`, `llms*.txt`, `robots.txt`, `manifest.webmanifest`, `accent.css`, the head and text of `index.html`, the file list and version in `sw.js`, and the name and port in `package.json`. Don't edit those by hand.
